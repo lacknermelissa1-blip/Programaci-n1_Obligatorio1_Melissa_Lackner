@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sugerencias — ArtExpo</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">ArtExpo</a>
+
+        <ul class="nav-links">
+            <li>
+                <a href="index.html" class="nav-link">Inicio</a>
+            </li>
+
+            <li>
+                <a href="catalogo.html" class="nav-link">Catálogo</a>
+            </li>
+
+            <li>
+                <a href="formulario.html" class="nav-link activo">Sugerencias</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Formulario -->
+        <section class="seccion">
+
+            <h1 class="seccion-titulo">
+                Sugerí una exposición
+            </h1>
+
+            <p class="seccion-subtitulo">
+                ¿Conocés una exposición que debería estar en nuestro catálogo?
+                Completá el formulario y la revisaremos.
+            </p>
+
+            <form id="formulario-sugerencia" class="formulario" novalidate>
+
+                <div class="campo-grupo">
+                    <label for="campo-nombre">
+                        Tu nombre <span class="obligatorio">*</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="campo-nombre"
+                        class="campo-input"
+                        placeholder="Ej: María García"
+                    >
+
+                    <span class="error-mensaje" id="error-nombre"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="campo-email">
+                        Correo electrónico <span class="obligatorio">*</span>
+                    </label>
+
+                    <input
+                        type="email"
+                        id="campo-email"
+                        class="campo-input"
+                        placeholder="Ej: maria@correo.com"
+                    >
+
+                    <span class="error-mensaje" id="error-email"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="campo-titulo">
+                        Título de la exposición <span class="obligatorio">*</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="campo-titulo"
+                        class="campo-input"
+                        placeholder="Ej: El surrealismo en América Latina"
+                    >
+
+                    <span class="error-mensaje" id="error-titulo"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="campo-museo">
+                        Museo o galería <span class="obligatorio">*</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="campo-museo"
+                        class="campo-input"
+                        placeholder="Ej: Museo Nacional de Artes Visuales"
+                    >
+
+                    <span class="error-mensaje" id="error-museo"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="campo-anio">
+                        Año estimado <span class="obligatorio">*</span>
+                    </label>
+
+                    <input
+                        type="number"
+                        id="campo-anio"
+                        class="campo-input"
+                        placeholder="Ej: 2026"
+                        min="2020"
+                        max="2030"
+                    >
+
+                    <span class="error-mensaje" id="error-anio"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="campo-valoracion">
+                        ¿Cuánto recomendarías esta expo? (1 a 10)
+                        <span class="obligatorio">*</span>
+                    </label>
+
+                    <input
+                        type="number"
+                        id="campo-valoracion"
+                        class="campo-input"
+                        placeholder="Ej: 8"
+                        min="1"
+                        max="10"
+                    >
+
+                    <span class="error-mensaje" id="error-valoracion"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="campo-tematica">
+                        Temática <span class="obligatorio">*</span>
+                    </label>
+
+                    <select id="campo-tematica" class="campo-input">
+                        <option value="">— Seleccioná una temática —</option>
+                        <option value="Abstracto">Abstracto</option>
+                        <option value="Fotografía">Fotografía</option>
+                        <option value="Escultura">Escultura</option>
+                        <option value="Arte digital">Arte digital</option>
+                        <option value="Instalación">Instalación</option>
+                        <option value="Pintura clásica">Pintura clásica</option>
+                        <option value="Arte contemporáneo">Arte contemporáneo</option>
+                        <option value="Otro">Otro</option>
+                    </select>
+
+                    <span class="error-mensaje" id="error-tematica"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="campo-comentario">
+                        Comentario adicional
+                    </label>
+
+                    <textarea
+                        id="campo-comentario"
+                        class="campo-input campo-textarea"
+                        placeholder="Contanos por qué recomendás esta exposición..."
+                        rows="4"
+                    ></textarea>
+                </div>
+
+                <div class="campo-grupo">
+                    <button
+                        type="submit"
+                        class="boton-principal boton-submit"
+                    >
+                        Enviar sugerencia
+                    </button>
+                </div>
+
+                <div id="mensaje-exito" class="mensaje-exito oculto">
+                    <p>
+                        ✓ ¡Gracias por tu sugerencia! La revisaremos pronto.
+                    </p>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            ArtExpo &copy; 2026 — Gestor de Exposiciones de Arte
+        </p>
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/formulario.js"></script>
+
+</body>
+
+</html>

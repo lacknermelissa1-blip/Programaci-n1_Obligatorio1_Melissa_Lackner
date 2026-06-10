@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle — ArtExpo</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">ArtExpo</a>
+
+        <ul class="nav-links">
+            <li>
+                <a href="index.html" class="nav-link">Inicio</a>
+            </li>
+
+            <li>
+                <a href="catalogo.html" class="nav-link">Catálogo</a>
+            </li>
+
+            <li>
+                <a href="formulario.html" class="nav-link">Sugerencias</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Migas de pan -->
+        <div class="migas">
+            <a href="catalogo.html">
+                ← Volver al catálogo
+            </a>
+        </div>
+
+        <!-- Detalle de la exposición -->
+        <section class="seccion detalle-principal">
+            <div id="contenedor-detalle">
+            </div>
+        </section>
+
+        <!-- Exposiciones relacionadas -->
+        <section class="seccion seccion-oscura">
+
+            <h2 class="seccion-titulo">
+                Exposiciones relacionadas
+            </h2>
+
+            <p class="seccion-subtitulo">
+                De la misma temática o museo
+            </p>
+
+            <div id="contenedor-relacionadas" class="grilla-tarjetas">
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            ArtExpo &copy; 2026 — Gestor de Exposiciones de Arte
+        </p>
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/detalle.js"></script>
+
+</body>
+
+</html>

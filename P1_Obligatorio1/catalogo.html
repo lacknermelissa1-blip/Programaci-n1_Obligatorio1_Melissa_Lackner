@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo — ArtExpo</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">ArtExpo</a>
+
+        <ul class="nav-links">
+            <li>
+                <a href="index.html" class="nav-link">Inicio</a>
+            </li>
+
+            <li>
+                <a href="catalogo.html" class="nav-link activo">Catálogo</a>
+            </li>
+
+            <li>
+                <a href="formulario.html" class="nav-link">Sugerencias</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Encabezado -->
+        <section class="seccion encabezado-catalogo">
+            <h1 class="seccion-titulo">
+                Catálogo de exposiciones
+            </h1>
+
+            <p class="seccion-subtitulo">
+                Explorá todas las exposiciones disponibles y filtralas según tus intereses.
+            </p>
+        </section>
+
+        <!-- Filtros -->
+        <section class="panel-filtros">
+
+            <div class="filtro-grupo">
+                <label for="busqueda">
+                    Buscar por título o artista
+                </label>
+
+                <input
+                    type="text"
+                    id="busqueda"
+                    class="filtro-input"
+                    placeholder="Ej: Picasso, Surrealismo..."
+                >
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="filtro-museo">
+                    Museo
+                </label>
+
+                <select id="filtro-museo" class="filtro-select">
+                    <option value="">Todos los museos</option>
+                </select>
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="filtro-tematica">
+                    Temática
+                </label>
+
+                <select id="filtro-tematica" class="filtro-select">
+                    <option value="">Todas las temáticas</option>
+                </select>
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="filtro-tag">
+                    Tags
+                </label>
+
+                <select id="filtro-tag" class="filtro-select">
+                    <option value="">Todos los tags</option>
+                </select>
+            </div>
+
+            <div class="filtro-grupo filtro-botones">
+                <button id="boton-aplicar" class="boton-principal">
+                    Aplicar filtros
+                </button>
+
+                <button id="boton-limpiar" class="boton-secundario">
+                    Limpiar
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Resultados -->
+        <section class="seccion">
+
+            <p id="contador-resultados" class="contador-resultados"></p>
+
+            <div id="contenedor-catalogo" class="grilla-tarjetas">
+            </div>
+
+            <div id="mensaje-sin-resultados" class="mensaje-vacio oculto">
+
+                <p>
+                    No se encontraron exposiciones con los filtros seleccionados.
+                </p>
+
+                <button id="boton-ver-todos" class="boton-secundario">
+                    Ver todas las exposiciones
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            ArtExpo &copy; 2026 — Gestor de Exposiciones de Arte
+        </p>
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/catalogo.js"></script>
+
+</body>
+
+</html>

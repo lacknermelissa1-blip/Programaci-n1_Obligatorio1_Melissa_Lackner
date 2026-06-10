@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtExpo — Gestor de Exposiciones</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">ArtExpo</a>
+
+        <ul class="nav-links">
+            <li>
+                <a href="index.html" class="nav-link activo">Inicio</a>
+            </li>
+
+            <li>
+                <a href="catalogo.html" class="nav-link">Catálogo</a>
+            </li>
+
+            <li>
+                <a href="formulario.html" class="nav-link">Sugerencias</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+
+        <button id="anterior" class="slider-btn slider-btn-izq">
+            &#8592;
+        </button>
+
+        <img
+            id="imagen"
+            src="img/slide1.png"
+            alt="Slider"
+            class="slider-imagen"
+        >
+
+        <div class="hero-texto">
+
+            <h1>
+                Gestor de Exposiciones de Arte
+            </h1>
+
+            <p>
+                Explorá museos, artistas y exposiciones.
+                Conocé fechas, disponibilidad y mucho más.
+            </p>
+
+            <a href="catalogo.html" class="boton-principal">
+                Ver catálogo completo
+            </a>
+
+        </div>
+
+        <button id="siguiente" class="slider-btn slider-btn-der">
+            &#8594;
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- Cuenta regresiva -->
+        <section class="seccion cuenta-regresiva-seccion">
+
+            <h2 class="seccion-titulo">
+                Próxima apertura
+            </h2>
+
+            <div id="contenedor-cuenta-regresiva">
+            </div>
+
+        </section>
+
+        <!-- Exposiciones destacadas -->
+        <section class="seccion">
+
+            <h2 class="seccion-titulo">
+                Exposiciones destacadas
+            </h2>
+
+            <p class="seccion-subtitulo">
+                Una selección especial para vos hoy
+            </p>
+
+            <div
+                id="contenedor-destacadas"
+                class="grilla-tarjetas"
+            >
+            </div>
+
+        </section>
+
+        <!-- Últimas incorporaciones -->
+        <section class="seccion seccion-oscura">
+
+            <h2 class="seccion-titulo">
+                Últimas incorporaciones
+            </h2>
+
+            <p class="seccion-subtitulo">
+                Las exposiciones más recientes del sistema
+            </p>
+
+            <div
+                id="contenedor-ultimas"
+                class="grilla-tarjetas"
+            >
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            ArtExpo &copy; 2026 — Gestor de Exposiciones de Arte
+        </p>
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/inicio.js"></script>
+
+</body>
+
+</html>
